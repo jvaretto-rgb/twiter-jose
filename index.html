@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>twiter_Jose | Microblogging Premium</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <!-- Supabase CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+<body class="dark-mode">
+    <div id="app">
+        <header class="glass-header">
+            <h1 id="logo">twiter_Jose</h1>
+        </header>
+
+        <main id="view-container">
+            <!-- Aquí se inyectarán las vistas (# / #new) -->
+            <div id="loader" class="loader">Iniciando sistema...</div>
+        </main>
+
+        <nav class="glass-nav">
+            <a href="#" class="nav-item" id="nav-feed">🏠</a>
+            <a href="#new" class="nav-item plus-btn" id="nav-new"><span>+</span></a>
+        </nav>
+    </div>
+
+    <!-- Configuración y Lógica -->
+    <script src="config.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
